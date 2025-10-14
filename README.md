@@ -9,7 +9,7 @@ Whether I'm programming or spending my free time playing some games with friends
 
 ## What I'm working on
 
-Currently I'm either making or connecting various API's, usually using Azure as a platform. Besides that I'm trying to figure out how LLM's work.
+Currently I'm either making or connecting various API's, or messing about with data in python. Besides that I'm trying to figure out how LLM's work.
 
 
 ## Contact me!

@@ -4,13 +4,9 @@ I'm Frank, a computer science student at Avans Breda in the Netherlands with a m
 
 Whether I'm programming or spending my free time playing some games with friends, expect me to be listening to an unhealthy amount of music.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=fsgabrsek&layout=compact&title_color=1F2939)
-
-
 ## What I'm working on
 
 Currently I'm either making or connecting various API's, or messing about with data in python. Besides that I'm trying to figure out how LLM's work.
-
 
 ## Contact me!
 
